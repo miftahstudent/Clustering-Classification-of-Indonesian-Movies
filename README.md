@@ -14,7 +14,7 @@ Tujuan utama proyek ini adalah:
 - Sumber: IMDb Indonesian Movies Dataset (Kaggle)
 - Fitur yang digunakan: genre, users_rating, year, dan atribut relevan lainnya
 - Data telah melalui proses cleaning dan preprocessing sebelum modeling
-# lINK DATASET = https://www.kaggle.com/datasets/dionisiusdh/imdb-indonesian-movies
+lINK DATASET = https://www.kaggle.com/datasets/dionisiusdh/imdb-indonesian-movies
 ---
 
 # 🔍 Analisis Clustering
